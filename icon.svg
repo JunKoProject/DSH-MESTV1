@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Memory Atlas">
+  <defs>
+    <radialGradient id="mmg" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#1b2330"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#mmg)" stroke="#2a3444" stroke-width="1.5"/>
+  <g stroke="#3d4c60" stroke-width="1.2" opacity="0.85">
+    <line x1="32" y1="32" x2="16" y2="18"/>
+    <line x1="32" y1="32" x2="48" y2="17"/>
+    <line x1="32" y1="32" x2="14" y2="44"/>
+    <line x1="32" y1="32" x2="49" y2="45"/>
+    <line x1="32" y1="32" x2="33" y2="50"/>
+    <line x1="16" y1="18" x2="33" y2="11"/>
+  </g>
+  <circle cx="16" cy="18" r="3.1" fill="#e3b23c"/>
+  <circle cx="48" cy="17" r="2.6" fill="#e2909e"/>
+  <circle cx="14" cy="44" r="2.8" fill="#6f9fd8"/>
+  <circle cx="49" cy="45" r="3.3" fill="#79c07a"/>
+  <circle cx="33" cy="50" r="2.4" fill="#a98bd8"/>
+  <circle cx="33" cy="11" r="2.1" fill="#5fb3a1"/>
+  <circle cx="32" cy="32" r="5.2" fill="#f2d9a6"/>
+  <circle cx="32" cy="32" r="8.4" fill="none" stroke="#f2d9a6" stroke-width="1" opacity="0.45"/>
+</svg>

@@ -1,0 +1,4 @@
+- insert:
+    - id: memory-map
+      name: '@local/memory-map'
+      config: {}
